@@ -23,9 +23,9 @@ Bx2 — cybersecurity student in Alexandria, Egypt. I build WhatsApp bots, the p
 
 
 ## 🚀 Projects
-- **[حَيدرة](https://haydraxbot.duckdns.org)** — WhatsApp pairing-code platform and multi-number bot — [Website](https://haydraxbot.duckdns.org) · [الكود](https://github.com/0xBx2/Bots-Website)
+- **[حَيدرة](https://haydraxbot.duckdns.org)** — WhatsApp pairing-code platform and multi-number bot — [Website](https://haydraxbot.duckdns.org) · [Source code](https://github.com/0xBx2/Bots-Website)
 - **[HaydraxBaileys](https://github.com/0xBx2/HaydraxBaileys)** — TypeScript WhatsApp Web library with interactive messages, published on npm
-- **[أكاديمية الشهاب](https://github.com/0xBx2/Elshehab)** — course platform for a chemistry teacher, Next.js + Prisma + SQLite
+- **[Elshehab Academy](https://github.com/0xBx2/Elshehab)** — course platform for a chemistry teacher, Next.js + Prisma + SQLite
 - **[Haydra Music Bot](https://github.com/0xBx2/Haydra-Music-Bot)** — Telegram voice-chat music bot in Python
 
 
