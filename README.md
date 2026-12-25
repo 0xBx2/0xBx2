@@ -45,7 +45,7 @@ Bx2 — cybersecurity student in Alexandria, Egypt. I build WhatsApp bots, the p
 
 ### Database
 
-[![Database](https://skillicons.dev/icons?i=mongodb,sqllite)](https://github.com/0xBx2)
+[![Database](https://skillicons.dev/icons?i=mongodb,sqlite)](https://github.com/0xBx2)
 
 ### Code Editor and IDE 
 
