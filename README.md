@@ -19,11 +19,20 @@
   src="https://camo.githubusercontent.com/9cda9e2e2ad31064380897afbfc7daa350ee0dc8e26a074c0c20a97b1b517020/68747470733a2f2f6d65646961322e67697068792e636f6d2f6d656469612f76312e59326c6b505463354d4749334e6a457861474e7a4e486b336154526c655846364d324e334e576830616d31774d5452776247396d61325a74616e5a6f654745354d586b334e435a6c634431324d563970626e526c636d35686246396e61575a66596e6c666157516d593351395a772f3249756455486449303735484c3032506b6b2f67697068792e676966"
   alt="Coding GIF"
 />
-Hi, I'm Bx2 👋<br><br>I'm a student and aspiring Cybersecurity Engineer with a strong interest in Cybersecurity, Networking, Linux, and Software Development.<br><br>I'm currently focused on building my skills through hands-on practice, labs, CTFs, and personal projects rather than only studying theory.<br><br>I love helping others learn what I love, because it helps me learn better.<br><br>I believe the best way to learn is to understand the concept, build it, break it, troubleshoot it, and document it.<br><br>Learn → Build → Break → Fix → Repeat.<br><br>🚀 Goal<br><br>My goal is to become a strong Cybersecurity Engineer with solid knowledge of networking, Linux, programming, and practical security.
+Bx2 — cybersecurity student in Alexandria, Egypt. I build WhatsApp bots, the platforms that run them, and Telegram tools.<br><br>I'm currently focused on building my skills through hands-on practice, labs, CTFs, and personal projects rather than only studying theory.<br><br>I love helping others learn what I love, because it helps me learn better.<br><br>I believe the best way to learn is to understand the concept, build it, break it, troubleshoot it, and document it.<br><br>Learn → Build → Break → Fix → Repeat.<br><br>🚀 Goal<br><br>My goal is to become a strong Cybersecurity Engineer with solid knowledge of networking, Linux, programming, and practical security.
+
+
+## 🚀 Projects
+- **[حَيدرة](https://haydraxbot.duckdns.org)** — WhatsApp pairing-code platform and multi-number bot — [الموقع](https://haydraxbot.duckdns.org) · [الكود](https://github.com/0xBx2/Bots-Website)
+- **[HaydraxBaileys](https://github.com/0xBx2/HaydraxBaileys)** — TypeScript WhatsApp Web library with interactive messages, published on npm
+- **[أكاديمية الشهاب](https://github.com/0xBx2/Elshehab)** — course platform for a chemistry teacher, Next.js + Prisma + SQLite
+- **[Haydra Music Bot](https://github.com/0xBx2/Haydra-Music-Bot)** — Telegram voice-chat music bot in Python
 
 
 ## Contact Me:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100092450379655)
+[![GitHub](https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white)](https://github.com/0xBx2)
+[![Email](https://img.shields.io/badge/Email-EA4335.svg?logo=gmail&logoColor=white)](mailto:hamza5000000000@gmail.com)
 
 # 🛠️ Tech Stack:
 ### 💻 programming languages
