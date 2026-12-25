@@ -37,7 +37,7 @@ Bx2 — cybersecurity student in Alexandria, Egypt. I build WhatsApp bots, the p
 # 🛠️ Tech Stack:
 ### 💻 programming languages
 
-[![programming languages](https://skillicons.dev/icons?i=js,html,css,cpp,dart,py,sqlite,ts,php)](https://github.com/0xBx2)
+[![programming languages](https://skillicons.dev/icons?i=js,html,css,cpp,dart,py,ts,php)](https://github.com/0xBx2)
 
 ### Frameworks
 
@@ -45,7 +45,7 @@ Bx2 — cybersecurity student in Alexandria, Egypt. I build WhatsApp bots, the p
 
 ### Database
 
-[![Database](https://skillicons.dev/icons?i=mongodb)](https://github.com/0xBx2)
+[![Database](https://skillicons.dev/icons?i=mongodb,sqllite)](https://github.com/0xBx2)
 
 ### Code Editor and IDE 
 
